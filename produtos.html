@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Busca - Digital Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-gray-800">
+    <header class="bg-white p-4">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+          <img
+            src="./assets/logo.svg"
+            alt="Logo Digital Store"
+            class="h-8 md:h-auto"
+          />
+        </div>
+        <div class="flex space-x-2 border rounded w-full md:w-auto">
+          <input
+            type="text"
+            name="Pesquisa"
+            id="Pesquisa"
+            placeholder="Buscar..."
+            class="border-none px-4 py-2 rounded w-full md:w-auto"
+          />
+          <button class="text-gray-400 px-4 py-2 rounded">
+            <img src="./assets/Search.svg" alt="Botão de Pesquisa" />
+          </button>
+        </div>
+        <div class="flex items-center space-x-2">
+          <img src="./assets/Carrinho.svg" alt="Carrinho" />
+          <img src="./assets/Usuario.svg" alt="Usuario" class="h-6" />
+          <span class="hidden sm:inline">Olá Francisco</span>
+        </div>
+      </div>
+      <div>
+        <nav
+          class="bg-white mt-2 p-4 flex flex-wrap space-x-2 md:space-x-6 text-gray-700 text-sm md:text-base"
+        >
+          <a href="./home.html" class="hover:text-pink-600">Home</a>
+          <a href="produtos.html" class="text-pink-600 font-semibold underline"
+            >Produtos</a
+          >
+          <a href="#" class="hover:text-pink-600">Categorias</a>
+          <a href="meusPedidos.html" class="hover:text-pink-600"
+            >Meus Pedidos</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="p-4 grid grid-cols-1 md:grid-cols-4 gap-6">
+      <aside class="w-full md:col-span-1 bg-white border rounded-lg p-4">
+        <h2 class="text-lg font-bold mb-6">Filtrar por</h2>
+
+        <div class="mb-6">
+          <h3 class="text-sm font-semibold text-gray-700 mb-2">Marca</h3>
+          <div class="space-y-2">
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Adidas</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Balenciaga</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>K-Swiss</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Nike</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Puma</span></label
+            >
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <h3 class="text-sm font-semibold text-gray-700 mb-2">Categoria</h3>
+          <div class="space-y-2">
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Casual</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Esportivo</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Utilitário</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Corrida</span></label
+            >
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <h3 class="text-sm font-semibold text-gray-700 mb-2">Gênero</h3>
+          <div class="space-y-2">
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Masculino</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Feminino</span></label
+            >
+            <label class="flex items-center space-x-2"
+              ><input type="checkbox" /> <span>Unisex</span></label
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-semibold text-gray-700 mb-2">Estado</h3>
+          <div class="space-y-2">
+            <label class="flex items-center space-x-2">
+              <input type="checkbox" checked class="form-checkbox text-black" />
+              <span class="text-sm text-gray-600">Novo</span>
+            </label>
+            <label class="flex items-center space-x-2">
+              <input type="checkbox" class="form-checkbox text-black" />
+              <span class="text-sm text-gray-600">Usado</span>
+            </label>
+          </div>
+        </div>
+      </aside>
+
+      <section class="w-full md:col-span-3">
+        <div
+          class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 mb-4"
+        >
+          <h2 class="text-lg font-semibold">258 produtos encontrados</h2>
+          <select class="px-4 py-2 border rounded text-sm w-full sm:w-auto">
+            <option>Ordenar por: mais relevante</option>
+            <option>Menor preço</option>
+            <option>Maior preço</option>
+            <option>Mais vendidos</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="./produto1.html"
+            ><div class="border rounded-lg p-4 relative">
+              <span
+                class="absolute top-2 left-2 bg-green-600 text-white text-xs px-2 py-1 rounded"
+                >30% OFF</span
+              >
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div></a
+          >
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <span
+                class="absolute top-2 left-2 bg-green-600 text-white text-xs px-2 py-1 rounded"
+                >30% OFF</span
+              >
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div></a
+          >
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+          <a href="./produto1.html">
+            <div class="border rounded-lg p-4 relative">
+              <img
+                src="./assets/TenisKSwiss.svg"
+                alt="K-Swiss V8"
+                class="mx-auto mb-2"
+              />
+              <h4 class="font-bold text-center text-sm truncate">
+                K-Swiss V8 - Masculino
+              </h4>
+              <p class="text-center text-gray-500 line-through text-sm">$200</p>
+              <p class="text-center text-red-600 font-bold text-lg">$100</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-10 px-6">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img
+            src="./assets/logoBranca.svg"
+            alt="Logo Digital Store"
+            class="h-8 md:h-auto"
+          />
+          <p class="text-sm mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" aria-label="Facebook">
+              <img src="./assets/facebook.svg" alt="Facebook" class="w-6 h-6" />
+            </a>
+            <a href="#" aria-label="Instagram">
+              <img
+                src="./assets/instagram.svg"
+                alt="Instagram"
+                class="w-6 h-6"
+              />
+            </a>
+            <a href="#" aria-label="Twitter">
+              <img src="./assets/twitter.svg" alt="Twitter" class="w-6 h-6" />
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Informação</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:underline">Sobre Drip Store</a></li>
+            <li><a href="#" class="hover:underline">Segurança</a></li>
+            <li><a href="#" class="hover:underline">Wishlist</a></li>
+            <li><a href="#" class="hover:underline">Blog</a></li>
+            <li><a href="#" class="hover:underline">Trabalhe conosco</a></li>
+            <li><a href="#" class="hover:underline">Meus Pedidos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Categorias</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:underline">Camisetas</a></li>
+            <li><a href="#" class="hover:underline">Calças</a></li>
+            <li><a href="#" class="hover:underline">Bonés</a></li>
+            <li><a href="#" class="hover:underline">Headphones</a></li>
+            <li><a href="#" class="hover:underline">Tênis</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contato</h3>
+          <p class="text-sm mb-2">
+            Av. Santos Dumont, 1510 - 1 andar - Aldeota, Fortaleza - CE,
+            60150-161
+          </p>
+          <p class="text-sm">(85) 3051-3411</p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center text-xs text-gray-400 border-t p-4">
+        © 2022 Digital College.
+      </div>
+    </footer>
+  </body>
+</html>

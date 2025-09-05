@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drip Store – Compra realizada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary: #c92071;
+        --dark: #1f1f1f;
+      }
+      body {
+        font-family: Inter, system-ui, Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#F9F8FE] text-[#1F1F1F]">
+    <header class="bg-white shadow-[0_10px_30px_rgba(141,114,32,0.05)]">
+      <div
+        class="max-w-[1240px] mx-auto px-5 py-3 flex items-center justify-between md:hidden"
+      >
+        <button class="p-2" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24">
+            <path
+              d="M4 6h16M4 12h16M4 18h16"
+              stroke="#1F1F1F"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+
+        <img src="assets/logo.svg" alt="Digital Store" class="h-6 w-auto" />
+
+        <div class="flex items-center gap-3">
+          <button class="p-2" aria-label="Buscar">
+            <svg width="20" height="20" viewBox="0 0 24 24">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="#CCCCCC"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <path
+                d="m21 21-4.3-4.3"
+                stroke="#CCCCCC"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </button>
+          <button class="relative p-2" aria-label="Carrinho">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              class="text-[var(--primary)]"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M6 6h15l-1.5 9h-12z"></path>
+              <circle cx="9" cy="20" r="1.5"></circle>
+              <circle cx="18" cy="20" r="1.5"></circle>
+            </svg>
+            <span
+              class="absolute -top-1 -right-1 h-[17px] w-[17px] rounded-full bg-[#EE4266] text-white text-[12px] leading-[18px] grid place-items-center"
+              >2</span
+            >
+          </button>
+        </div>
+      </div>
+
+      <div class="hidden md:block">
+        <div
+          class="max-w-[1240px] mx-auto px-6 pt-[34px] pb-[18px] flex items-center justify-between"
+        >
+          <img src="assets/logo.svg" alt="Digital Store" class="h-11" />
+
+          <div
+            class="flex items-center w-[559px] h-[60px] rounded-[8px] bg-[#474747]/[.04] px-5"
+          >
+            <input
+              class="w-full bg-transparent outline-none text-[16px] leading-[28px] tracking-[0.75px] text-[#1F1F1F] placeholder:text-[#1F1F1F]/80"
+              placeholder="Tênis"
+              type="text"
+            />
+            <svg
+              class="h-6 w-6 opacity-50"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </div>
+
+          <div class="flex items-center gap-6">
+            <a
+              href="criarConta.html"
+              class="text-[16px] leading-[28px] tracking-[0.75px] underline text-[#474747]"
+              >Cadastre-se</a
+            >
+            <a
+              href="acessarConta.html"
+              class="grid place-items-center h-10 px-5 rounded-[8px] bg-[var(--primary)] text-white text-[14px] font-bold"
+              >Entrar</a
+            >
+            <button class="relative p-2" aria-label="Carrinho">
+              <svg
+                class="h-6 w-6 text-[var(--primary)]"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M6 6h15l-1.5 9h-12z"></path>
+                <circle cx="9" cy="20" r="1.5"></circle>
+                <circle cx="18" cy="20" r="1.5"></circle>
+              </svg>
+              <span
+                class="absolute -top-1 -right-1 h-[17px] w-[17px] rounded-full bg-[#EE4266] text-white text-[12px] leading-[18px] grid place-items-center"
+                >2</span
+              >
+            </button>
+          </div>
+        </div>
+
+        <nav
+          class="max-w-[1240px] mx-auto px-6 pb-6 flex items-center gap-8 text-[16px] leading-[28px] tracking-[0.75px]"
+        >
+          <a class="text-[#474747]" href="home.html">Home</a>
+          <a
+            class="text-[var(--primary)] font-bold relative after:content-[''] after:absolute after:left-0 after:-bottom-[6px] after:h-[2px] after:w-[77px] after:bg-[var(--primary)] after:rounded" href="produtos.html"
+            >Produtos</a
+          >
+          <a class="text-[#474747]" href="#">Categorias</a>
+          <a class="text-[#474747]" href="meusPedidos.html">Meus Pedidos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 md:pb-12">
+      <section
+  class="mx-auto w-full max-w-[315px] md:max-w-[838px] bg-white rounded-[4px] border
+         px-5 pt-5 pb-12 md:px-[30px] md:pt-[30px] md:pb-[56px]
+         flex flex-col items-center gap-[20px]">
+
+        <img
+          src="assets/success.png"
+          alt="Sucesso"
+          class="h-9 w-auto md:h-[74px]"
+        />
+
+        <h1
+          class="text-center font-bold text-[24px] leading-[38px] tracking-[0.75px] md:text-[32px] md:leading-[36px] md:tracking-[1px]"
+        >
+          Compra Realizada <br class="hidden md:block" />
+          com sucesso!
+        </h1>
+
+        <div class="w-[255px] md:w-full">
+          <hr class="border-t border-[#CCCCCC]" />
+
+          <div class="mt-[10px] space-y-[10px]">
+            <div
+              class="text-[16px] leading-[24px] tracking-[0.75px] font-bold text-[#474747]"
+            >
+              Informações Pessoais
+            </div>
+            <div class="flex flex-col gap-[6px] text-[14px] leading-[22px]">
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Nome:</span
+                ><span class="text-[#1F1F1F]">Francisco Antonio Pereira</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">CPF:</span
+                ><span class="text-[#1F1F1F]">123485913-35</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Email</span
+                ><span class="text-[#1F1F1F]">francisco@gmail.com</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Celular</span
+                ><span class="text-[#1F1F1F]">(85) 5555-5555</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-[10px] border-t border-[#CCCCCC]" />
+
+          <div class="space-y-[10px]">
+            <div
+              class="text-[16px] leading-[24px] tracking-[0.75px] font-bold text-[#474747]"
+            >
+              Informações de Entrega
+            </div>
+            <div class="flex flex-col gap-[6px] text-[14px] leading-[22px]">
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Endereço:</span
+                ><span class="text-[#1F1F1F]">Rua João Pessoa, 333</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Bairro:</span
+                ><span class="text-[#1F1F1F]">Centro</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Cidade:</span
+                ><span class="text-[#1F1F1F]">Fortaleza, Ceará</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">CEP:</span
+                ><span class="text-[#1F1F1F]">433-8800</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-[10px] border-t border-[#CCCCCC]" />
+
+          <div class="space-y-[10px]">
+            <div
+              class="text-[16px] leading-[24px] tracking-[0.75px] font-bold text-[#474747]"
+            >
+              Informações de Pagamento
+            </div>
+            <div class="flex flex-col gap-[6px] text-[14px] leading-[22px]">
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Titular do Cartão:</span
+                ><span class="text-[#1F1F1F]">FRANCISCO A P</span>
+              </div>
+              <div class="flex gap-[10px]">
+                <span class="text-[#8F8F8F]">Final:</span
+                ><span class="text-[#1F1F1F]">*********2020</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-[10px] border-t border-[#CCCCCC]" />
+
+          <div class="space-y-[10px]">
+            <div
+              class="text-[16px] leading-[24px] tracking-[0.75px] font-bold text-[#474747]"
+            >
+              Resumo da compra
+            </div>
+
+            <div class="flex items-center gap-5 h-[60px]">
+              <div
+                class="relative w-[71.18px] h-[58px] rounded-[2.7px] bg-[#E2E3FF] shadow-[0_2.67px_16.68px_rgba(0,0,0,0.05)] grid place-items-center overflow-hidden"
+              >
+                <img
+                  src="assets/White-Sneakers-PNG-Clipart%202.png"
+                  alt="Tênis"
+                  class="w-[50.63px] h-[25.19px] object-contain select-none"
+                  draggable="false"
+                />
+              </div>
+
+              <div
+                class="text-[14px] font-bold leading-5 tracking-[0.75px] max-w-[164px]"
+              >
+                Tênis Nike Revolution 6 Next Nature Masculino
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-[10px] rounded-[4px] border border-[rgba(246,170,28,0.15)] bg-[rgba(246,170,28,0.05)] p-5"
+          >
+            <div class="flex items-start justify-between">
+              <div
+                class="text-[18px] leading-[34px] tracking-[0.75px] font-bold"
+              >
+                Total
+              </div>
+              <div
+                class="text-[18px] leading-[34px] tracking-[0.75px] font-bold"
+              >
+                R$ 219,00
+              </div>
+            </div>
+            <div
+              class="text-right text-[12px] leading-[22px] tracking-[1px] text-[#8F8F8F]"
+            >
+              ou 10x de R$ 21,00 sem juros
+            </div>
+          </div>
+
+          <div class="flex gap-4 mt-6 mb-6 md:mb-8">
+            <a href="#" class="flex-1 text-center rounded-md border border-gray-300 py-3 text-sm font-medium">Imprimir Recibo</a>
+            <a href="home.html" class="flex-1 text-center rounded-md bg-amber-500 hover:bg-amber-600 text-white py-3 text-sm font-semibold">Voltar para Home</a>
+          </div>
+    </main>
+
+    <footer class="bg-[#1F1F1F] text-white">
+      <div
+        class="mx-auto w-full max-w-[375px] md:max-w-[1240px] px-5 pt-6 pb-6 md:py-12"
+      >
+        <div class="md:grid md:grid-cols-4 md:gap-8">
+          <div>
+            <img
+              src="assets/logoBranca.svg"
+              alt="Digital Store"
+              class="h-[30px] w-auto brightness-0 invert"
+            />
+            <p class="mt-4 max-w-[307px] text-[14px] leading-[22px] opacity-90">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore.
+            </p>
+            <div class="mt-4 flex items-center gap-6">
+              <img src="assets/facebook.svg" alt="Facebook" class="h-5 w-5" />
+              <img src="assets/instagram.svg" alt="Instagram" class="h-5 w-5" />
+              <img src="assets/twitter.svg" alt="Twitter" class="h-5 w-5" />
+            </div>
+          </div>
+
+          <div class="mt-8 grid grid-cols-2 gap-10 md:mt-0 md:col-span-2">
+            <div>
+              <h4 class="mb-2 text-[18px] leading-[22px] font-semibold">
+                Informação
+              </h4>
+              <ul class="space-y-1 text-[16px] leading-[31px]">
+                <li>Sobre Drip Store</li>
+                <li>Segurança</li>
+                <li>Wishlist</li>
+                <li>Blog</li>
+                <li>Trabalhe conosco</li>
+                <li>Meus Pedidos</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="mb-2 text-[18px] leading-[22px] font-semibold">
+                Informação
+              </h4>
+              <ul class="space-y-1 text-[16px] leading-[31px]">
+                <li>Camisetas</li>
+                <li>Calças</li>
+                <li>Bonés</li>
+                <li>Headphones</li>
+                <li>Tênis</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-8 md:mt-0">
+            <h4 class="mb-2 text-[18px] leading-[22px] font-semibold">
+              Contato
+            </h4>
+            <p class="text-[16px] leading-[31px] opacity-90">
+              Av. Santos Dumont, 1510 - 1 andar - Aldeota, Fortaleza - CE,
+              60150-161
+            </p>
+            <p class="mt-3 text-[16px] leading-[31px] opacity-90">
+              (85) 3051-3411
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6 h-px bg-white/30"></div>
+        <div class="py-4 text-center text-[13px] opacity-90">
+          © 2022 Digital College
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
